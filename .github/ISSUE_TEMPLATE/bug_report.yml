@@ -1,0 +1,53 @@
+name: Bug report
+description: Create a report to help us improve
+title: "[Bug]: "
+labels: []
+assignees:
+  - qianlifeng
+
+body:
+  - type: input
+    id: platform
+    attributes:
+      label: Platform
+      description: Enter your operating system.
+      placeholder: macOS, Windows, or Linux
+    validations:
+      required: true
+
+  - type: input
+    id: linux_environment
+    attributes:
+      label: Linux Environment
+      description: Optional. Linux users can enter their desktop environment and display server; otherwise leave blank.
+      placeholder: GNOME / Wayland, KDE Plasma / X11 (Xorg), etc.
+    validations:
+      required: false
+
+  - type: input
+    id: wox_version
+    attributes:
+      label: Wox Version
+      description: In Wox, type `copy version` to copy the current version. You can also find it in Settings -> About.
+      placeholder: 2.4.4
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: A clear and concise description of what the bug is.
+      placeholder: What happened? What did you expect?
+    validations:
+      required: true
+
+  - type: markdown
+    attributes:
+      value: |
+        > **Security vulnerabilities:** Do not report security issues here. Use [GitHub Private Vulnerability Reporting](https://github.com/Wox-launcher/Wox/security/advisories/new) as described in [SECURITY.md](https://github.com/Wox-launcher/Wox/blob/master/SECURITY.md).
+
+        ### Optional diagnostic summary
+        GitHub issues and attachments are public. Include the steps to reproduce the problem.
+        To add a summary, run `feedback` in Wox (or `feedback crash` for a specific crash) and choose the GitHub issue action.
+        Review the generated `wox-feedback-*.zip` and [DATA_AND_PRIVACY.md](https://github.com/Wox-launcher/Wox/blob/master/DATA_AND_PRIVACY.md) before attaching it. You can run `feedback` -> `Clear logs` to clear older local logs. Never attach raw logs or private `wox-crash-*.zip` packages (they can contain searches, file paths, plugin output, or process memory).
